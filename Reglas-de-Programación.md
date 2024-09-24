@@ -8,7 +8,7 @@ Este apartado de reglas, nos dará las bases para que organicemos correctamente 
 
 - Los métodos que no sean ni getters ni setters pueden ir directamente en los controladores.
 
-_ex. _
+_ex._
 
 ```php
     public function getName(): string
