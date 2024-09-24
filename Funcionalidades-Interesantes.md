@@ -1,1 +1,1 @@
-mimi
+En esta página describimos las funcionalidades interesantes, y en qué archivos están implementadas (especifique la línea exacta desde donde arranca la implementación).
