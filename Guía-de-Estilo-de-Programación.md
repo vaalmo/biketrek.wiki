@@ -1,4 +1,4 @@
-Dentro de esta guía veremos como usar Laravel Pint desde nuestro proyecto, con el fin de tener un código mucho más limpio y estandarizado dentro del equipo de trabajo. 
+Dentro de esta guía veremos como usar **Laravel Pint** desde nuestro proyecto, con el fin de tener un código mucho más limpio y estandarizado dentro del equipo de trabajo. 
 
 Primero debe instalarse Pint desde la consola, como una dependencia normal. 
 
