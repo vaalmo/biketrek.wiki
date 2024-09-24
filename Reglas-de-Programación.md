@@ -27,7 +27,7 @@ _ex._
 
 - En los métodos dentro de los controladores, acceder a los atributos de los modelos con los getters, de esta manera
 
-```
+```php
 $fish->getName()
 ```
 
@@ -35,11 +35,11 @@ $fish->getName()
 
 - Cuando el tipo de retorno sea diferente a View, por ejemplo una importación como esta
 
-```
+```php
     public function save(Request $request): \Illuminate\Http\RedirectResponse {}
 ```
 Se debe poner la importación en la parte de arriba junto con las otras importaciones y llamar ya a RedirectResponse de esta forma
 
-```
+```php
     public function save(Request $request): RedirectResponse {}
 ```
