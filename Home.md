@@ -16,4 +16,4 @@ Este proyecto está siendo desarrollado por:
 
 [Guía de Estilo de Programación](https://github.com/vaalmo/biketrek/wiki/Gu%C3%ADa-de-Estilo-de-Programaci%C3%B3n)
 
-
+[Reglas de Programación](https://github.com/vaalmo/biketrek/wiki/Reglas-de-Programaci%C3%B3n)
