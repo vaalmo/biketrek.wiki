@@ -18,7 +18,7 @@ Este proyecto está siendo desarrollado por:
 
 [Reglas de Programación](https://github.com/vaalmo/biketrek/wiki/Reglas-de-Programaci%C3%B3n)
 
-Funcionalidades Interesantes
+[Funcionalidades Interesantes](https://github.com/vaalmo/biketrek/wiki/Funcionalidades-Interesantes)
 
 [Pantallazos](https://github.com/vaalmo/biketrek/wiki/Pantallazos)
 
