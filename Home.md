@@ -6,7 +6,7 @@ Somos un e-commerce de bicicletas y accesorios, donde podrás encontrar todo lo 
 
 Este proyecto está siendo desarrollado por: 
 
-- Juan José Villa Soria ()
+- Juan José Villa Soria
 - Valentina Morales Villada
 - Santiago Celis Loaiza
 
