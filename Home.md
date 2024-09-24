@@ -14,4 +14,6 @@ Este proyecto está siendo desarrollado por:
 
 [Entregable](https://github.com/vaalmo/biketrek/wiki/Entregable)
 
+[Guía de Estilo de Programación](https://github.com/vaalmo/biketrek/wiki/Gu%C3%ADa-de-Estilo-de-Programaci%C3%B3n)
+
 
