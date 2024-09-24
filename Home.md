@@ -20,7 +20,7 @@ Este proyecto está siendo desarrollado por:
 
 Funcionalidades Interesantes
 
-Pantallazos
+[Pantallazos](https://github.com/vaalmo/biketrek/wiki/Pantallazos)
 
 
 
