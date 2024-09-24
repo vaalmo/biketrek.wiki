@@ -6,7 +6,7 @@ Somos un e-commerce de bicicletas y accesorios, donde podrás encontrar todo lo 
 
 Este proyecto está siendo desarrollado por: 
 
-- Juan José Villa Soria
+- Juan José Villa Soria ()
 - Valentina Morales Villada
 - Santiago Celis Loaiza
 
@@ -17,3 +17,8 @@ Este proyecto está siendo desarrollado por:
 [Guía de Estilo de Programación](https://github.com/vaalmo/biketrek/wiki/Gu%C3%ADa-de-Estilo-de-Programaci%C3%B3n)
 
 [Reglas de Programación](https://github.com/vaalmo/biketrek/wiki/Reglas-de-Programaci%C3%B3n)
+
+Funcionalidades Interesantes
+
+Pantallazos
+
