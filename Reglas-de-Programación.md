@@ -28,7 +28,7 @@ _ex._
 - En los métodos dentro de los controladores, acceder a los atributos de los modelos con los getters, de esta manera
 
 ```php
-$fish->getName()
+    $fish->getName()
 ```
 
 - Además dentro de los controladores no se deben hacer validaciones.
