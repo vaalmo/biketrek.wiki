@@ -21,3 +21,25 @@ _ex._
         $this->attributes['name'] = $name; 
     } 
 ```
+
+
+## Reglas de Controladores 
+
+- En los métodos dentro de los controladores, acceder a los atributos de los modelos con los getters, de esta manera
+
+```
+$fish->getName()
+```
+
+- Además dentro de los controladores no se deben hacer validaciones.
+
+- Cuando el tipo de retorno sea diferente a View, por ejemplo una importación como esta
+
+```
+    public function save(Request $request): \Illuminate\Http\RedirectResponse {}
+```
+Se debe poner la importación en la parte de arriba junto con las otras importaciones y llamar ya a RedirectResponse de esta forma
+
+```
+    public function save(Request $request): RedirectResponse {}
+```
