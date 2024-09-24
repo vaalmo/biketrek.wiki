@@ -86,3 +86,5 @@ En este caso se está llamando únicamente a la función "create" dentro del con
 - No meter código de PHP en las vistas, keep it simple, no código espaguetti.
 
 - Para cada modelo, se recomienda crear un subdirectorio dentro de resources/views, que contenga los archivos de Blade para mostrar, crear, etc. Ya que así se verá más organizado y será mucho más fácil realizar cambios, que si fuera un solo archivo gigante.
+
+![image](https://github.com/user-attachments/assets/4e24af73-68c4-468b-a5e7-2a7565be1d24)
