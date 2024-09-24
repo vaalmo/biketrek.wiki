@@ -10,5 +10,8 @@ Este proyecto está siendo desarrollado por:
 - Valentina Morales Villada
 - Santiago Celis Loaiza
 
-## Enlaces importnates
+## Enlaces importantes
+
+[Entregable](https://github.com/vaalmo/biketrek/wiki/Entregable)
+
 
