@@ -14,4 +14,5 @@ BikeTrek es una tienda virtual de bicicletas y accesorios para estas, equipamien
 
 ## 4. Diagrama de Arquitectura
 
-..
+![BikeTrek_Architecture](https://github.com/user-attachments/assets/15c5a1fc-da87-4478-8fcc-2b057276f87a)
+
